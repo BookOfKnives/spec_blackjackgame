@@ -3,6 +3,7 @@ from tkinter import *
 from tkinter import ttk
 
 class Card:
+    """Card class, has suit & value."""
     def __init__(self, suit, value):
         self.suit = suit
         self.value = value
